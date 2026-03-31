@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Event</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="main_content">
+        <div class="form_box">
+            <div class="form_title">
+                Event Registration Form
+            </div>
+            <div class="form_content">
+                <form>
+                    <div class="separator"></div>
+                    <label class="form_label">Name</label>
+                    <input type="text" name="first_name" class="form_textbox_short">
+                    <input type="text" name="last_name" class="form_textbox_short">
+                    <div class="separator"></div>
+
+                    <label class="form_label">Company</label>
+                    <input type="text" name="company" class="form_textbox">
+                    <div class="separator"></div>
+
+                    <label class="form_label">Email</label>
+                    <input type="text" name="email" class="form_textbox">
+                    <div class="separator"></div>
+
+                    <label class="form_label">Phone</label>
+                    <input type="text" name="area_code" class="form_textbox_short">
+                    <input type="text" name="phone_number" class="form_textbox_short">
+                    <div class="separator"></div>
+
+                    <label class="form_label">Subject</label>
+                    <select name="subject" class="form_textbox">
+                        <option value="">Choose Option</option>
+                        <option value="1">Matematika</option>
+                        <option value="2">Fisika</option>
+                        <option value="3">Biologi</option>
+                    </select>
+                    <div class="separator"></div>
+
+                    <label class="form_label_horizontal">
+                        Are you an existing customer?
+                    </label>
+
+                    <ul class="form_radio_horizontal">
+
+                        <li>
+                            <input type="radio" name="is_existing" value="yes" checked>
+                        </li>
+
+                        <li class="item_text">Yes</li>
+
+                        <li>
+                            <input type="radio" name="is_existing" value="no">
+                        </li>
+
+                        <li class="item_text">No</li>
+
+                    </ul>
+
+                    <div class="separator"></div>
+                    <input type="button" value="REGISTER" class="form_button_red">
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

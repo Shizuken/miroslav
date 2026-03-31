@@ -1,0 +1,79 @@
+body {
+    background-color: grey;
+    color: #000000;
+    font-family:verdana;
+    font-size: 12px;
+}
+#main_content {
+    width: 50%;
+    margin: auto;
+}
+.form_box {
+    border:solid 1px #000000;
+    background-color: #fff;
+    height: 550px;
+    margin: 50px 0 0 0;
+}
+.form_title {
+    border: solid 1px #000000;
+    background-color: #000000;
+    color: #fff;
+    height: 32px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 11px;
+}
+.form_content{
+    width: 90%;
+    margin: auto;
+}
+.form_label {
+    width: 75px;
+    margin: 20px 0 0 0;
+    display: inline-block;
+    font-weight: bold;
+}
+.form_label_horizontal {
+    width: 300px;
+    margin: 20px 0 0 0;
+    display: inline-block;
+    font-weight: bold;
+}
+.form_textbox_short{
+    width: 200px;
+    height: 30px;
+    background-color: #dadada;
+    border: solid 1px #bebebe;
+    border-radius: 4px;
+    margin-left: 23px
+}
+.form_textbox{
+    width:430px;
+    height:30px;
+    background-color: #dadada;
+    border: solid 1px #bebebe;
+    border-radius: 4px;
+    margin-left: 23px
+}
+.form_radio_horizontal{
+    margin: 0;
+    padding: 0;
+}
+.form_radio_horizontal li {
+    list-style:none;
+    display:inline;
+}
+.form_radio_horizontal li.item_text {
+    margin-right: 30px;
+}
+.form_button_red {
+    color:#fff;
+    background-color: #ff5353;
+    border: solid 1px #ff3434;
+    padding: 10px 30px 10px 30px;
+    border-radius: 5px;
+}
+.separator{
+    clear:both;
+    margin: 25px 0 25px 0;
+}
